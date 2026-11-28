@@ -269,3 +269,81 @@ body {
   max-width: 1280px;
   margin: 0 auto;
 }
+
+/* Hero motion graphics */
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(244, 162, 97, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 162, 97, 0.12) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at center, black 20%, transparent 70%);
+  animation: grid-pan 12s linear infinite;
+}
+
+.hero-blob {
+  position: absolute;
+  width: 26rem;
+  height: 26rem;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.35;
+  animation: drift 16s ease-in-out infinite alternate;
+}
+
+.hero-blob-1 { background: #f4a261; top: -6rem; left: -8rem; }
+.hero-blob-2 { background: #fad7c3; top: 30%; right: -10rem; animation-delay: -6s; }
+.hero-blob-3 { background: #e8845c; bottom: -12rem; left: 30%; opacity: 0.22; animation-delay: -11s; }
+
+.hero-ring {
+  background: conic-gradient(#b9561d, #f4a261, #fad7c3, transparent 70%, #b9561d);
+  animation: spin 5s linear infinite;
+}
+
+.hero-halo {
+  border: 2px solid rgba(244, 162, 97, 0.55);
+  animation: halo 2.8s ease-out infinite;
+}
+
+.hero-float {
+  animation: float-soft 4s ease-in-out infinite;
+}
+
+.text-shimmer {
+  background-size: 200% auto;
+  animation: shimmer 5s ease-in-out infinite alternate;
+}
+
+@keyframes grid-pan {
+  to { background-position: 56px 56px; }
+}
+
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(5rem, 3rem, 0) scale(1.2); }
+}
+
+@keyframes halo {
+  0% { transform: scale(0.95); opacity: 0.9; }
+  100% { transform: scale(1.18); opacity: 0; }
+}
+
+@keyframes float-soft {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -7px; }
+}
+
+@keyframes shimmer {
+  from { background-position: 0% center; }
+  to { background-position: 100% center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-grid,
+  .hero-blob,
+  .hero-ring,
+  .hero-halo,
+  .hero-float,
+  .text-shimmer {
+    animation: none;
+  }
+}

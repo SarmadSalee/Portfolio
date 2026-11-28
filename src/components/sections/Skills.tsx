@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { skills } from "@/data/portfolio";
 
-const categories = ["Frontend", "Backend", "AI", "Cloud", "Tools"];
+const categories = ["Frontend", "Backend", "AI", "Marketing", "Cloud", "Tools"];
 
 export function Skills() {
   const sectionRef = useRef<HTMLDivElement>(null);

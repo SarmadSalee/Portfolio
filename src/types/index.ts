@@ -8,17 +8,19 @@ export interface Project {
   title: string;
   description: string;
   overview: string;
-  problem: string;
-  solution: string;
-  architecture: string;
+  problem?: string;
+  solution?: string;
+  architecture?: string;
   techStack: string[];
   screenshots: string[];
-  github: string;
+  github?: string;
   liveDemo: string;
   results: string[];
   category: string;
   logo?: string;
   image?: string;
+  /** The image is a site screenshot: show it without the title overlay. */
+  isScreenshot?: boolean;
 }
 
 export interface Skill {

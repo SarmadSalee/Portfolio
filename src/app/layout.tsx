@@ -9,14 +9,14 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://sarmad-dev-portfolio.vercel.app";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Sarmad Saleem | Full Stack Developer & SaaS Product Builder",
     template: "%s | Sarmad Saleem",
   },
   description:
-    "I'm Sarmad Saleem, a Senior Full Stack Developer building SaaS products, AI automation systems, and enterprise software with React, Next.js, Node.js, MongoDB, and AWS. 5+ years of experience, 50+ projects shipped.",
+    "I'm Sarmad Saleem, a Senior Full Stack Developer building SaaS products, AI automation systems, and enterprise software with React, Next.js, Node.js, MongoDB, and AWS.",
   keywords: [
     "Sarmad Saleem",
     "Full Stack Developer",
@@ -85,12 +85,13 @@ export const metadata: Metadata = {
     },
   },
   verification: {
-    // Add your Google Search Console verification code here, e.g. google: "xxxxxxxxxxxxx"
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
   },
   category: "Portfolio",
   applicationName: "Sarmad Saleem Portfolio",
 };
+
+export const metadata: Metadata = baseMetadata;
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -118,6 +119,80 @@ const jsonLd = {
     "https://www.linkedin.com/in/sarmad-saleem-dev",
   ],
 };
+
+function toolSeo({
+  title,
+  description,
+  slug,
+}: {
+  title: string;
+  description: string;
+  slug: string;
+}) {
+  return {
+    title: {
+      default: title,
+      template: `${title} | ToolNova`,
+    },
+    description,
+    openGraph: {
+      title,
+      description,
+      images: [
+        {
+          url: `${SITE_URL}/og-image.png`,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${SITE_URL}/og-image.png`],
+    },
+    canonical: `${SITE_URL}/tools/${slug}`,
+  };
+}
+
+function blogSeo({
+  title,
+  description,
+  slug,
+}: {
+  title: string;
+  description: string;
+  slug: string;
+}) {
+  return {
+    title: {
+      default: title,
+      template: `${title} | ToolNova Blog`,
+    },
+    description,
+    openGraph: {
+      title,
+      description,
+      images: [
+        {
+          url: `${SITE_URL}/blog-og.png`,
+          width: 1200,
+          height: 630,
+          alt: title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [`${SITE_URL}/blog-og.png`],
+    },
+    canonical: `${SITE_URL}/blog/${slug}`,
+  };
+}
 
 export default function RootLayout({
   children,
@@ -148,10 +223,6 @@ export default function RootLayout({
             gtag('config', 'G-H742CC2C9K');
           `}
         </Script>
-        <Script
-          src="https://sc.lfeeder.com/lftracker_v1_Xbp1oaE0yBq4EdVj.js"
-          strategy="afterInteractive"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -165,7 +236,7 @@ export default function RootLayout({
             <Footer />
           </SmoothScroll>
         </ThemeProvider>
-      </body>
-    </html>
-  );
+      </html>
+    );
+  }
 }

@@ -83,53 +83,57 @@ export function Projects() {
                       className="absolute inset-0 w-full h-full object-cover"
                     />
                   )}
-                  {project.image && (
+                  {project.image && !project.isScreenshot && (
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/30" />
                   )}
-                  <div className="absolute top-4 left-4 flex items-center gap-1.5">
-                    <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
-                    <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
-                  </div>
-                  <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-white/70 text-[10px] font-semibold text-foreground/70 tracking-wide uppercase">
-                    {project.category}
-                  </div>
-                  <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
-                    {project.logo ? (
-                      <img
-                        src={project.logo}
-                        alt={`${project.title} logo`}
-                        className="w-16 h-16 object-contain mb-4 drop-shadow-lg"
-                      />
-                    ) : (
-                      <div className="w-16 h-16 rounded-2xl bg-white shadow-lift flex items-center justify-center mb-4">
-                        <span className="text-primary font-bold text-lg">
-                          {project.title.charAt(0)}
-                        </span>
+                  {!project.isScreenshot && (
+                    <>
+                      <div className="absolute top-4 left-4 flex items-center gap-1.5">
+                        <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-white/70" />
                       </div>
-                    )}
-                    <h3
-                      className={`text-lg sm:text-xl font-bold font-heading ${
-                        project.image ? "text-white" : "text-foreground"
-                      }`}
-                    >
-                      {project.title}
-                    </h3>
-                    <p
-                      className={`text-xs mt-1 max-w-xs line-clamp-2 ${
-                        project.image ? "text-white/80" : "text-muted"
-                      }`}
-                    >
-                      {project.description}
-                    </p>
-                  </div>
+                      <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-white/70 text-[10px] font-semibold text-foreground/70 tracking-wide uppercase">
+                        {project.category}
+                      </div>
+                      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+                        {project.logo ? (
+                          <img
+                            src={project.logo}
+                            alt={`${project.title} logo`}
+                            className="w-16 h-16 object-contain mb-4 drop-shadow-lg"
+                          />
+                        ) : (
+                          <div className="w-16 h-16 rounded-2xl bg-white shadow-lift flex items-center justify-center mb-4">
+                            <span className="text-primary font-bold text-lg">
+                              {project.title.charAt(0)}
+                            </span>
+                          </div>
+                        )}
+                        <h3
+                          className={`text-lg sm:text-xl font-bold font-heading ${
+                            project.image ? "text-white" : "text-foreground"
+                          }`}
+                        >
+                          {project.title}
+                        </h3>
+                        <p
+                          className={`text-xs mt-1 max-w-xs line-clamp-2 ${
+                            project.image ? "text-white/80" : "text-muted"
+                          }`}
+                        >
+                          {project.description}
+                        </p>
+                      </div>
+                    </>
+                  )}
                   <div className="absolute bottom-4 right-4 w-9 h-9 rounded-full bg-white shadow-lift flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
                     <FiChevronRight className="text-primary" size={16} />
                   </div>
                 </div>
 
                 <div className="p-6 sm:p-8">
-                  <div className="flex flex-wrap gap-2 mb-4">
+                  <div className="flex flex-wrap gap-2 mb-4 empty:hidden">
                     {project.techStack.slice(0, 4).map((tech) => (
                       <span
                         key={tech}
@@ -200,76 +204,88 @@ export function Projects() {
                   </p>
                 </div>
 
-                <div>
-                  <h4 className="text-sm font-semibold text-foreground mb-2">
-                    Problem
-                  </h4>
-                  <p className="text-sm text-muted leading-relaxed">
-                    {selectedProjectData.problem}
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="text-sm font-semibold text-foreground mb-2">
-                    Solution
-                  </h4>
-                  <p className="text-sm text-muted leading-relaxed">
-                    {selectedProjectData.solution}
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="text-sm font-semibold text-foreground mb-2">
-                    Architecture
-                  </h4>
-                  <p className="text-sm text-muted leading-relaxed">
-                    {selectedProjectData.architecture}
-                  </p>
-                </div>
-
-                <div>
-                  <h4 className="text-sm font-semibold text-foreground mb-3">
-                    Tech Stack
-                  </h4>
-                  <div className="flex flex-wrap gap-2">
-                    {selectedProjectData.techStack.map((tech) => (
-                      <span
-                        key={tech}
-                        className="text-xs rounded-full bg-bg-soft text-muted border border-border px-3 py-1.5 inline-block"
-                      >
-                        {tech}
-                      </span>
-                    ))}
+                {selectedProjectData.problem && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-foreground mb-2">
+                      Problem
+                    </h4>
+                    <p className="text-sm text-muted leading-relaxed">
+                      {selectedProjectData.problem}
+                    </p>
                   </div>
-                </div>
+                )}
 
-                <div>
-                  <h4 className="text-sm font-semibold text-foreground mb-3">
-                    Results
-                  </h4>
-                  <ul className="space-y-2">
-                    {selectedProjectData.results.map((result) => (
-                      <li
-                        key={result}
-                        className="flex items-start gap-3 text-sm text-muted"
-                      >
-                        <span className="w-1.5 h-1.5 rounded-full bg-success mt-1.5 shrink-0" />
-                        {result}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                {selectedProjectData.solution && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-foreground mb-2">
+                      Solution
+                    </h4>
+                    <p className="text-sm text-muted leading-relaxed">
+                      {selectedProjectData.solution}
+                    </p>
+                  </div>
+                )}
+
+                {selectedProjectData.architecture && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-foreground mb-2">
+                      Architecture
+                    </h4>
+                    <p className="text-sm text-muted leading-relaxed">
+                      {selectedProjectData.architecture}
+                    </p>
+                  </div>
+                )}
+
+                {selectedProjectData.techStack.length > 0 && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-foreground mb-3">
+                      Tech Stack
+                    </h4>
+                    <div className="flex flex-wrap gap-2">
+                      {selectedProjectData.techStack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="text-xs rounded-full bg-bg-soft text-muted border border-border px-3 py-1.5 inline-block"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {selectedProjectData.results.length > 0 && (
+                  <div>
+                    <h4 className="text-sm font-semibold text-foreground mb-3">
+                      Results
+                    </h4>
+                    <ul className="space-y-2">
+                      {selectedProjectData.results.map((result) => (
+                        <li
+                          key={result}
+                          className="flex items-start gap-3 text-sm text-muted"
+                        >
+                          <span className="w-1.5 h-1.5 rounded-full bg-success mt-1.5 shrink-0" />
+                          {result}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
                 <div className="flex gap-4 pt-4">
-                  <a
-                    href={selectedProjectData.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary flex items-center gap-2 px-6 py-3 rounded-xl text-sm"
-                  >
-                    <FiGithub size={16} />
-                    GitHub
-                  </a>
+                  {selectedProjectData.github && (
+                    <a
+                      href={selectedProjectData.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-secondary flex items-center gap-2 px-6 py-3 rounded-xl text-sm"
+                    >
+                      <FiGithub size={16} />
+                      GitHub
+                    </a>
+                  )}
                   <a
                     href={selectedProjectData.liveDemo}
                     target="_blank"

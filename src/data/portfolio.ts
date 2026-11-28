@@ -68,6 +68,7 @@ export const timeline: Timeline[] = [
 export const skills: Skill[] = [
 	{ name: "React", category: "Frontend" },
 	{ name: "Next.js", category: "Frontend" },
+	{ name: "Angular", category: "Frontend" },
 	{ name: "TypeScript", category: "Frontend" },
 	{ name: "Tailwind", category: "Frontend" },
 	{ name: "Redux", category: "Frontend" },
@@ -102,9 +103,17 @@ export const skills: Skill[] = [
 	{ name: "Workflow Automation", category: "AI" },
 	{ name: "n8n", category: "AI" },
 	{ name: "Zapier", category: "AI" },
+	{ name: "GoHighLevel (GHL)", category: "Marketing" },
+	{ name: "GHL Automation", category: "Marketing" },
+	{ name: "Meta Ads", category: "Marketing" },
+	{ name: "Google Ads", category: "Marketing" },
+	{ name: "Social Media Marketing", category: "Marketing" },
+	{ name: "SEO", category: "Marketing" },
 	{ name: "AWS (EC2, S3)", category: "Cloud" },
 	{ name: "Docker", category: "Cloud" },
 	{ name: "CI/CD", category: "Cloud" },
+	{ name: "DevOps", category: "Cloud" },
+	{ name: "DevSecOps", category: "Cloud" },
 	{ name: "Linux", category: "Cloud" },
 	{ name: "Vercel", category: "Cloud" },
 	{ name: "Git", category: "Tools" },
@@ -393,6 +402,72 @@ export const projects: Project[] = [
 		],
 		category: "Automation",
 	},
+	{
+		id: "riskeyo",
+		title: "Riskeyo",
+		description:
+			"KYC, AML and compliance platform for regulated businesses, with a web console and REST API.",
+		overview:
+			"A compliance platform for regulated businesses such as banks, fintechs, money-transfer firms, insurers and real estate. It brings customer onboarding checks and screening into one place, aligned with FATF Recommendations.",
+		solution:
+			"Identity verification (documents, face and liveness, address, video KYC), business verification with beneficial owners and e-signature, sanctions, PEP and adverse-media screening with fuzzy, phonetic and cross-script name matching, risk scoring, enhanced due diligence forms, transaction monitoring and a full audit trail.",
+		techStack: ["KYC", "AML Screening", "Web Console", "REST API"],
+		screenshots: ["/riskeyo.jpg"],
+		image: "/riskeyo.jpg",
+		isScreenshot: true,
+		liveDemo: "https://riskeyo.com",
+		results: [],
+		category: "SaaS",
+	},
+	{
+		id: "enquirylink",
+		title: "EnquiryLink",
+		description:
+			"Lead generation and referral platform for UK specialist services.",
+		overview:
+			"Connects consumer enquiries with independent, appropriately authorised service providers across housing disrepair, debt support and personal injury.",
+		solution:
+			"A mobile-friendly consumer website with a four-step enquiry journey, dedicated campaign pages and forms, consent-first data handling, a 'Verify our details' page with easy opt-out, and a section for business partners.",
+		techStack: ["Lead Generation", "Web Development"],
+		screenshots: ["/enquirylink.jpg"],
+		image: "/enquirylink.jpg",
+		isScreenshot: true,
+		liveDemo: "https://www.enquirylink.com",
+		results: [],
+		category: "Web App",
+	},
+	{
+		id: "oxygen-pakistan",
+		title: "Oxygen Pakistan",
+		description:
+			"Website and online store for a medical and industrial gas supplier in Karachi and Lahore.",
+		overview:
+			"Website and online store for Oxygen Pakistan (Care Gas Services), a medical and industrial gas supplier offering 24/7 delivery in Karachi and Lahore.",
+		solution:
+			"A WooCommerce store with a custom Elementor design, WhatsApp and click-to-call ordering, city and service-area pages for local SEO, Google and Meta shop integrations, a reviews showcase, security hardening and page caching.",
+		techStack: ["WordPress", "WooCommerce", "Elementor", "Yoast SEO", "Meta Pixel"],
+		screenshots: ["/oxygen-pakistan.jpg"],
+		image: "/oxygen-pakistan.jpg",
+		isScreenshot: true,
+		liveDemo: "https://oxygenpakistan.com",
+		results: [],
+		category: "WordPress",
+	},
+	{
+		id: "watchdesk",
+		title: "Watchdesk",
+		description:
+			"Operator console with administrator-issued accounts and logged sessions.",
+		overview:
+			"A web app for operators. Accounts are issued by an administrator, operators sign in with a username and password, and sessions are logged.",
+		techStack: [],
+		screenshots: ["/watchdesk.jpg"],
+		image: "/watchdesk.jpg",
+		isScreenshot: true,
+		liveDemo: "https://app.cctv-chat.sbs/",
+		results: [],
+		category: "Web App",
+	},
 ];
 
 export const experiences: Experience[] = [
@@ -531,6 +606,12 @@ export const aiLabItems = [
 
 export const services: Service[] = [
 	{
+		title: "Angular, Laravel & PHP Development",
+		description:
+			"5+ years of experience building web applications with Angular, Laravel and PHP.",
+		icon: "code",
+	},
+	{
 		title: "B2B SaaS Development",
 		description:
 			"Build production-ready B2B SaaS platforms using MERN stack with real-time features.",
@@ -571,6 +652,18 @@ export const services: Service[] = [
 		description:
 			"Package and deploy desktop applications for Windows and macOS.",
 		icon: "monitor",
+	},
+	{
+		title: "GHL Automation",
+		description:
+			"Marketing and lead follow-up automation with GoHighLevel (GHL).",
+		icon: "zap",
+	},
+	{
+		title: "Digital Marketing & SEO",
+		description:
+			"Meta Ads, Google Ads, social media marketing and search engine optimization.",
+		icon: "trending",
 	},
 ];
 

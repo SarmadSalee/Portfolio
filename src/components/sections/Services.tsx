@@ -12,6 +12,7 @@ import {
   FiUsers,
   FiMonitor,
   FiSmartphone,
+  FiTrendingUp,
 } from "react-icons/fi";
 import { services } from "@/data/portfolio";
 
@@ -25,6 +26,7 @@ const serviceIcons: Record<string, React.ReactNode> = {
   users: <FiUsers size={24} />,
   monitor: <FiMonitor size={24} />,
   smartphone: <FiSmartphone size={24} />,
+  trending: <FiTrendingUp size={24} />,
 };
 
 export function Services() {

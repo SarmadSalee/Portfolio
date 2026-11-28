@@ -4,12 +4,12 @@ A modern, single-page portfolio built with **Next.js 16**, **TypeScript**, and *
 
 ## ✨ Features
 
-- **Hero** — personal intro with live availability badge, tech badges, and key stats
+- **Hero** — personal intro with live availability badge, tech badges, key stats, and motion graphics (animated photo ring, drifting background, floating chips, scroll progress bar)
 - **About** — bio and background
-- **Skills** — categorized skill matrix (Frontend, Backend, AI, Cloud, Tools)
+- **Skills** — categorized skill matrix (Frontend, Backend, AI, Marketing, Cloud, Tools)
 - **Case Studies** — clickable project cards with modals showing overview, problem, solution, architecture, tech stack, and results. Cards support custom logos and background screenshots
 - **AI Lab** — showcase of AI/ML capabilities (RAG, agents, embeddings, LLM apps)
-- **Services** — B2B SaaS, Flutter, REST APIs, real-time systems, cloud, WordPress
+- **Services** — B2B SaaS, Flutter, REST APIs, real-time systems, cloud, WordPress, desktop packaging, digital marketing and SEO
 - **Experience** — detailed work history with achievements and technologies
 - **Testimonials** — client and peer feedback
 - **Currently Building** — live/in-progress/planned project tracker
