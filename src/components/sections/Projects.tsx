@@ -298,7 +298,9 @@ export function Projects() {
                       className="btn-primary flex items-center gap-2 px-6 py-3 rounded-xl text-sm"
                     >
                       <FiExternalLink size={16} />
-                      Live Demo
+                      {selectedProjectData.liveDemo.includes("play.google.com")
+                          ? "Google Play"
+                          : "Live Demo"}
                     </a>
                   )}
                 </div>

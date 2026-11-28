@@ -160,6 +160,40 @@ export const projects: Project[] = [
 		],
 		category: "Enterprise",
 	},
+	{
+		id: "maxhr-android",
+		title: "Max HR (Android)",
+		description:
+			"Android app for managing people, with clock in and out, payslips, teams, leave requests and documents.",
+		overview:
+			"Mobile app of the Max HR platform, published on Google Play by MERP Technologies for startups and enterprises.",
+		solution:
+			"A workday dashboard with clock in and out, automatic payslips, team profiles, leave requests, and document upload, sharing and signature.",
+		techStack: ["Flutter", "Android", "Firebase"],
+		screenshots: ["/maxhr-android.jpg"],
+		image: "/maxhr-android.jpg",
+		isScreenshot: true,
+		liveDemo: "https://play.google.com/store/apps/details?id=com.tanxe.android.catalystmobileapp",
+		results: [],
+		category: "Mobile App",
+	},
+	{
+		id: "max-invoice-android",
+		title: "Max Invoice (Android)",
+		description:
+			"Android invoicing app to create, send and track invoices from a phone.",
+		overview:
+			"Invoicing app for freelancers, service providers and companies, published on Google Play by MERP Technologies.",
+		solution:
+			"Create invoices on the go, add products or services, send invoices from mobile, and track overdue and late payments.",
+		techStack: ["Android", "Invoicing"],
+		screenshots: ["/max-invoice-android.jpg"],
+		image: "/max-invoice-android.jpg",
+		isScreenshot: true,
+		liveDemo: "https://play.google.com/store/apps/details?id=com.maxerp.invoice",
+		results: [],
+		category: "Mobile App",
+	},
 	// 	{
 	// 		id: "ai-resume-analyzer",
 	// 		title: "AI Resume Analyzer",
