@@ -9,7 +9,7 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://sarmad-dev-portfolio.vercel.app";
 
-const baseMetadata: Metadata = {
+export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: "Sarmad Saleem | Full Stack Developer & SaaS Product Builder",
@@ -91,8 +91,6 @@ const baseMetadata: Metadata = {
   applicationName: "Sarmad Saleem Portfolio",
 };
 
-export const metadata: Metadata = baseMetadata;
-
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
@@ -119,80 +117,6 @@ const jsonLd = {
     "https://www.linkedin.com/in/sarmad-saleem-dev",
   ],
 };
-
-function toolSeo({
-  title,
-  description,
-  slug,
-}: {
-  title: string;
-  description: string;
-  slug: string;
-}) {
-  return {
-    title: {
-      default: title,
-      template: `${title} | ToolNova`,
-    },
-    description,
-    openGraph: {
-      title,
-      description,
-      images: [
-        {
-          url: `${SITE_URL}/og-image.png`,
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [`${SITE_URL}/og-image.png`],
-    },
-    canonical: `${SITE_URL}/tools/${slug}`,
-  };
-}
-
-function blogSeo({
-  title,
-  description,
-  slug,
-}: {
-  title: string;
-  description: string;
-  slug: string;
-}) {
-  return {
-    title: {
-      default: title,
-      template: `${title} | ToolNova Blog`,
-    },
-    description,
-    openGraph: {
-      title,
-      description,
-      images: [
-        {
-          url: `${SITE_URL}/blog-og.png`,
-          width: 1200,
-          height: 630,
-          alt: title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [`${SITE_URL}/blog-og.png`],
-    },
-    canonical: `${SITE_URL}/blog/${slug}`,
-  };
-}
 
 export default function RootLayout({
   children,
@@ -236,7 +160,7 @@ export default function RootLayout({
             <Footer />
           </SmoothScroll>
         </ThemeProvider>
-      </html>
-    );
-  }
+      </body>
+    </html>
+  );
 }

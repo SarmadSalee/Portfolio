@@ -8,10 +8,6 @@ import { Experience } from "@/components/sections/Experience";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CurrentlyBuilding } from "@/components/sections/CurrentlyBuilding";
 import { Contact } from "@/components/sections/Contact";
-import { ToolSearch } from "@/components/tools/ToolSearch";
-import { FeaturedTools } from "@/components/tools/FeaturedTools";
-import { FeaturedBlog } from "@/components/blog/FeaturedBlog";
-import { Categories } from "@/components/categories/Categories";
 
 export default function Home() {
   return (
@@ -26,10 +22,6 @@ export default function Home() {
       <Testimonials />
       <CurrentlyBuilding />
       <Contact />
-      <ToolSearch />
-      <FeaturedTools />
-      <FeaturedBlog />
-      <Categories />
     </>
   );
 }
