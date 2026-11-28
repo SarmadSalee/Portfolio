@@ -506,9 +506,9 @@ export const projects: Project[] = [
 		id: "n8n-lead-qualification",
 		title: "AI Lead Qualification (n8n)",
 		description:
-			"Sample workflow: a new lead arrives by webhook, AI rates the enquiry, the contact is saved to the CRM and the sales team is alerted about hot leads.",
+			"Workflow design: a new lead arrives by webhook, AI rates the enquiry, the contact is saved to the CRM and the sales team is alerted about hot leads.",
 		overview:
-			"A sample automation workflow, not a client project: a new lead arrives by webhook, AI rates the enquiry, the contact is saved to the CRM and the sales team is alerted about hot leads.",
+			"An automation workflow design: a new lead arrives by webhook, AI rates the enquiry, the contact is saved to the CRM and the sales team is alerted about hot leads.",
 		techStack: ["n8n", "Webhooks", "AI", "CRM"],
 		screenshots: ["/n8n-lead-qualification.jpg"],
 		image: "/n8n-lead-qualification.jpg",
@@ -520,9 +520,9 @@ export const projects: Project[] = [
 		id: "n8n-invoice-processing",
 		title: "Invoice Email Processing (n8n)",
 		description:
-			"Sample workflow: an email with an invoice arrives, AI reads the file, the amount and date are logged to a sheet and the team is notified.",
+			"Workflow design: an email with an invoice arrives, AI reads the file, the amount and date are logged to a sheet and the team is notified.",
 		overview:
-			"A sample automation workflow, not a client project: an email with an invoice arrives, AI reads the file, the amount and date are logged to a sheet and the team is notified.",
+			"An automation workflow design: an email with an invoice arrives, AI reads the file, the amount and date are logged to a sheet and the team is notified.",
 		techStack: ["n8n", "Email", "AI", "Google Sheets"],
 		screenshots: ["/n8n-invoice-processing.jpg"],
 		image: "/n8n-invoice-processing.jpg",
@@ -534,9 +534,9 @@ export const projects: Project[] = [
 		id: "ghl-lead-follow-up",
 		title: "Lead Follow-Up Pipeline (GHL)",
 		description:
-			"Sample workflow: a landing page form is filled in, an SMS and email reply goes out, a reminder follows after a wait and the lead is moved to booking a call.",
+			"Workflow design: a landing page form is filled in, an SMS and email reply goes out, a reminder follows after a wait and the lead is moved to booking a call.",
 		overview:
-			"A sample automation workflow, not a client project: a landing page form is filled in, an SMS and email reply goes out, a reminder follows after a wait and the lead is moved to booking a call.",
+			"An automation workflow design: a landing page form is filled in, an SMS and email reply goes out, a reminder follows after a wait and the lead is moved to booking a call.",
 		techStack: ["GoHighLevel", "SMS", "Email", "Pipelines"],
 		screenshots: ["/ghl-lead-follow-up.jpg"],
 		image: "/ghl-lead-follow-up.jpg",
@@ -548,9 +548,9 @@ export const projects: Project[] = [
 		id: "ghl-appointment-reviews",
 		title: "Appointments and Reviews (GHL)",
 		description:
-			"Sample workflow: a booking creates a calendar event, a reminder goes out before the visit, the status is updated afterwards and a review is requested.",
+			"Workflow design: a booking creates a calendar event, a reminder goes out before the visit, the status is updated afterwards and a review is requested.",
 		overview:
-			"A sample automation workflow, not a client project: a booking creates a calendar event, a reminder goes out before the visit, the status is updated afterwards and a review is requested.",
+			"An automation workflow design: a booking creates a calendar event, a reminder goes out before the visit, the status is updated afterwards and a review is requested.",
 		techStack: ["GoHighLevel", "Calendars", "Reminders", "Reviews"],
 		screenshots: ["/ghl-appointment-reviews.jpg"],
 		image: "/ghl-appointment-reviews.jpg",

@@ -46,7 +46,7 @@ export function Projects() {
             Case <span className="text-gradient">Studies</span>
           </h2>
           <p className="text-lg text-muted max-w-2xl mx-auto">
-            Products, client work and sample automation workflows. Click any
+            Products, client work and automation workflow designs. Click any
             project to explore it.
           </p>
         </motion.div>
