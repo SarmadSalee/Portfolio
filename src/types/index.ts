@@ -14,7 +14,7 @@ export interface Project {
   techStack: string[];
   screenshots: string[];
   github?: string;
-  liveDemo: string;
+  liveDemo?: string;
   results: string[];
   category: string;
   logo?: string;

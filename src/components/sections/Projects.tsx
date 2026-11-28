@@ -46,8 +46,8 @@ export function Projects() {
             Case <span className="text-gradient">Studies</span>
           </h2>
           <p className="text-lg text-muted max-w-2xl mx-auto">
-            Real products with real impact. Click any project to explore the
-            full case study.
+            Products, client work and sample automation workflows. Click any
+            project to explore it.
           </p>
         </motion.div>
 
@@ -286,15 +286,17 @@ export function Projects() {
                       GitHub
                     </a>
                   )}
-                  <a
-                    href={selectedProjectData.liveDemo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-primary flex items-center gap-2 px-6 py-3 rounded-xl text-sm"
-                  >
-                    <FiExternalLink size={16} />
-                    Live Demo
-                  </a>
+                  {selectedProjectData.liveDemo && (
+                    <a
+                      href={selectedProjectData.liveDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-primary flex items-center gap-2 px-6 py-3 rounded-xl text-sm"
+                    >
+                      <FiExternalLink size={16} />
+                      Live Demo
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>
