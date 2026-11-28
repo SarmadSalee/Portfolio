@@ -35,7 +35,7 @@ export function About() {
             <span className="text-gradient">Product Builder</span>
           </h2>
           <p className="text-lg text-muted max-w-3xl mx-auto leading-relaxed">
-            From WordPress intern to Senior Full Stack Developer â€” a story of continuous evolution,
+            From WordPress intern to Senior Full Stack Developer — a story of continuous evolution,
             deep technical curiosity, and a relentless drive to build software that makes a difference.
           </p>
         </motion.div>

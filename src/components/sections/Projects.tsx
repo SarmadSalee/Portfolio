@@ -79,6 +79,8 @@ export function Projects() {
                   {project.image && (
                     <img
                       src={project.image}
+                      loading="lazy"
+                      decoding="async"
                       alt={project.title}
                       className="absolute inset-0 w-full h-full object-cover"
                     />
@@ -100,6 +102,8 @@ export function Projects() {
                         {project.logo ? (
                           <img
                             src={project.logo}
+                        loading="lazy"
+                        decoding="async"
                             alt={`${project.title} logo`}
                             className="w-16 h-16 object-contain mb-4 drop-shadow-lg"
                           />

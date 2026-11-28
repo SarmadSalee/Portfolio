@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
@@ -9,27 +9,43 @@ import { ThemeProvider } from "@/components/providers/ThemeProvider";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://sarmad-dev-portfolio.vercel.app";
 
+const TITLE = "Sarmad Saleem | Full Stack Developer & AI Automation";
+const DESCRIPTION =
+  "Senior Full Stack Developer building SaaS, CRM/ERP and AI automation with React, Angular, Node.js, Laravel, n8n and GoHighLevel. Based in Karachi.";
+const OG_IMAGE = {
+  url: "/og-cover.png",
+  width: 1200,
+  height: 630,
+  alt: "Sarmad Saleem, Senior Full Stack Developer: SaaS, AI automation, n8n and GoHighLevel",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Sarmad Saleem | Full Stack Developer & SaaS Product Builder",
+    default: TITLE,
     template: "%s | Sarmad Saleem",
   },
-  description:
-    "I'm Sarmad Saleem, a Senior Full Stack Developer building SaaS products, AI automation systems, and enterprise software with React, Next.js, Node.js, MongoDB, and AWS.",
+  description: DESCRIPTION,
   keywords: [
     "Sarmad Saleem",
-    "Full Stack Developer",
-    "AI Engineer",
-    "SaaS Product Builder",
+    "Full Stack Developer Karachi",
+    "SaaS Developer",
+    "AI Automation",
+    "n8n Developer",
+    "GoHighLevel Automation",
     "React Developer",
     "Next.js Developer",
-    "Node.js",
-    "AWS",
-    "MongoDB",
-    "TypeScript",
-    "Enterprise Software",
-    "AI Automation",
+    "Angular Developer",
+    "Laravel Developer",
+    "PHP Developer",
+    "Node.js Developer",
+    "Flutter Developer",
+    "DevOps",
+    "DevSecOps",
+    "CRM and ERP Development",
+    "SEO",
+    "Meta Ads",
+    "Google Ads",
   ],
   authors: [{ name: "Sarmad Saleem", url: SITE_URL }],
   creator: "Sarmad Saleem",
@@ -52,26 +68,17 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: "Sarmad Saleem",
     locale: "en_US",
-    title: "Sarmad Saleem | Full Stack Developer & SaaS Product Builder",
-    description:
-      "I build SaaS products, AI automation systems, and enterprise software with React, Next.js, Node.js, MongoDB, and AWS.",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Sarmad Saleem — Logo",
-      },
-    ],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     site: "@sarmadsaleem",
     creator: "@sarmadsaleem",
-    title: "Sarmad Saleem | Full Stack Developer & SaaS Product Builder",
-    description:
-      "I build SaaS products, AI automation systems, and enterprise software with React, Next.js, Node.js, MongoDB, and AWS.",
-    images: ["/og-image.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+    images: [OG_IMAGE],
   },
   robots: {
     index: true,
@@ -91,30 +98,63 @@ export const metadata: Metadata = {
   applicationName: "Sarmad Saleem Portfolio",
 };
 
+export const viewport: Viewport = {
+  themeColor: "#0E1623",
+};
+
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Sarmad Saleem",
-  url: SITE_URL,
-  image: `${SITE_URL}/sarmad-mark.svg`,
-  jobTitle: "Senior Full Stack Developer",
-  worksFor: {
-    "@type": "Organization",
-    name: "Max HR",
-  },
-  knowsAbout: [
-    "SaaS Product Development",
-    "AI Automation",
-    "React",
-    "Next.js",
-    "Node.js",
-    "AWS",
-    "MongoDB",
-    "Enterprise Software",
-  ],
-  sameAs: [
-    "https://github.com/SarmadSalee",
-    "https://www.linkedin.com/in/sarmad-saleem-dev",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: "Sarmad Saleem",
+      description: DESCRIPTION,
+      publisher: { "@id": `${SITE_URL}/#person` },
+    },
+    {
+      "@type": "ProfilePage",
+      url: SITE_URL,
+      name: TITLE,
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      mainEntity: { "@id": `${SITE_URL}/#person` },
+    },
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#person`,
+      name: "Sarmad Saleem",
+      url: SITE_URL,
+      image: `${SITE_URL}/profile.png`,
+      jobTitle: "Senior Full Stack Developer",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Karachi",
+        addressCountry: "PK",
+      },
+      knowsAbout: [
+        "SaaS Product Development",
+        "AI Automation",
+        "n8n",
+        "GoHighLevel",
+        "React",
+        "Next.js",
+        "Angular",
+        "Node.js",
+        "Laravel",
+        "PHP",
+        "Flutter",
+        "DevOps",
+        "DevSecOps",
+        "AWS",
+        "Search Engine Optimization",
+        "Digital Marketing",
+      ],
+      sameAs: [
+        "https://github.com/SarmadSalee",
+        "https://www.linkedin.com/in/sarmad-saleem-dev",
+      ],
+    },
   ],
 };
 
@@ -132,9 +172,6 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
-        <link rel="canonical" href={`${SITE_URL}/`} />
-        <meta name="theme-color" content="#0E1623" />
-        <meta name="author" content="Sarmad Saleem" />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-H742CC2C9K"
           strategy="afterInteractive"

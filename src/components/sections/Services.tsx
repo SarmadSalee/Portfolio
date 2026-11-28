@@ -55,7 +55,7 @@ export function Services() {
             <span className="text-gradient">Services</span>
           </h2>
           <p className="text-lg text-muted max-w-2xl mx-auto">
-            From AI integration to enterprise architecture â€” I deliver
+            From AI integration to enterprise architecture — I deliver
             production-ready solutions.
           </p>
         </motion.div>
