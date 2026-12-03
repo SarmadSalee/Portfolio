@@ -34,8 +34,8 @@ export const timeline: Timeline[] = [
 		year: "2021",
 	},
 	{
-		title: "WordPress Developer",
-		description: "Built custom themes, plugins, and optimized site performance",
+		title: "WordPress & Shopify Developer",
+		description: "Built custom WordPress themes and plugins, and Shopify stores",
 		year: "2021",
 	},
 	{
@@ -59,11 +59,6 @@ export const timeline: Timeline[] = [
 		year: "2024",
 	},
 	{
-		title: "Shopify Developer",
-		description: "Building and customizing Shopify stores for e-commerce brands",
-		year: "2024",
-	},
-	{
 		title: "SaaS Product Builder",
 		description: "Designing and launching AI-powered SaaS products",
 		year: "2025",
@@ -83,6 +78,8 @@ export const skills: Skill[] = [
 	{ name: "WordPress", category: "Frontend" },
 	{ name: "Shopify", category: "Frontend" },
 	{ name: "Liquid", category: "Frontend" },
+	{ name: "WooCommerce", category: "Frontend" },
+	{ name: "Elementor", category: "Frontend" },
 	{ name: "Node.js", category: "Backend" },
 	{ name: "Express", category: "Backend" },
 	{ name: "Laravel", category: "Backend" },
@@ -569,29 +566,6 @@ export const projects: Project[] = [
 
 export const experiences: Experience[] = [
 	{
-		role: "Shopify Developer",
-		company: "Freelance",
-		period: "Dec 2024 – Present",
-		achievements: [
-			"Built and launched Shopify stores end to end, from store setup and theme selection to product catalogue, payments and shipping",
-			"Customized Shopify themes with Liquid, HTML, CSS and JavaScript, creating custom sections and blocks for Online Store 2.0",
-			"Integrated and configured Shopify apps for reviews, upsells, subscriptions, email marketing and inventory",
-			"Optimized store speed, mobile experience and on-page SEO to improve conversion rates",
-			"Set up Meta Pixel, Google Analytics and Google and Meta shopping channels for tracking and ads",
-			"Automated order, customer and marketing workflows with Shopify Flow, webhooks and n8n",
-		],
-		technologies: [
-			"Shopify",
-			"Liquid",
-			"Online Store 2.0",
-			"Shopify Apps",
-			"Shopify Flow",
-			"JavaScript",
-			"Meta Pixel",
-			"SEO",
-		],
-	},
-	{
 		role: "Senior Full Stack Developer",
 		company: "Max HR",
 		period: "May 2023 – Present",
@@ -649,15 +623,17 @@ export const experiences: Experience[] = [
 		technologies: ["Node.js", "Express", "React", "JavaScript", "REST APIs"],
 	},
 	{
-		role: "WordPress Developer",
+		role: "WordPress & Shopify Developer",
 		company: "Plan Z Web",
 		period: "Aug 2021 – Jan 2022",
 		achievements: [
-			"Developed custom WordPress solutions tailored to diverse client specifications",
+			"Developed custom WordPress and WooCommerce solutions tailored to diverse client specifications",
 			"Engineered and deployed custom WordPress plugins to extend CMS functionality",
-			"Customized intricate themes and optimized overall site speed and performance metrics",
+			"Built and customized Shopify stores, editing themes with Liquid, HTML, CSS and JavaScript",
+			"Set up Shopify products, collections, payments, shipping and apps for client stores",
+			"Customized intricate themes and optimized overall site speed, SEO and performance metrics",
 		],
-		technologies: ["WordPress", "PHP", "MySQL", "JavaScript", "HTML/CSS"],
+		technologies: ["WordPress", "WooCommerce", "Shopify", "Liquid", "PHP", "MySQL", "JavaScript", "HTML/CSS"],
 	},
 	{
 		role: "WordPress Intern",
@@ -768,9 +744,9 @@ export const services: Service[] = [
 		icon: "layout",
 	},
 	{
-		title: "Shopify Development",
+		title: "WordPress & Shopify Development",
 		description:
-			"2 years building Shopify stores: setup, Liquid theme customization, apps, speed and SEO.",
+			"WordPress, WooCommerce and Shopify stores: setup, theme customization, apps and plugins, speed and SEO.",
 		icon: "layout",
 	},
 	{

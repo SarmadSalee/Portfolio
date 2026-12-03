@@ -42,6 +42,8 @@ export const metadata: Metadata = {
     "Flutter Developer",
     "Shopify Developer",
     "Shopify Liquid Theme Development",
+    "WordPress Developer",
+    "WooCommerce Developer",
     "DevOps",
     "DevSecOps",
     "CRM and ERP Development",
