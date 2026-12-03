@@ -59,6 +59,11 @@ export const timeline: Timeline[] = [
 		year: "2024",
 	},
 	{
+		title: "Shopify Developer",
+		description: "Building and customizing Shopify stores for e-commerce brands",
+		year: "2024",
+	},
+	{
 		title: "SaaS Product Builder",
 		description: "Designing and launching AI-powered SaaS products",
 		year: "2025",
@@ -76,6 +81,8 @@ export const skills: Skill[] = [
 	{ name: "React Native", category: "Frontend" },
 	{ name: "Laravel", category: "Frontend" },
 	{ name: "WordPress", category: "Frontend" },
+	{ name: "Shopify", category: "Frontend" },
+	{ name: "Liquid", category: "Frontend" },
 	{ name: "Node.js", category: "Backend" },
 	{ name: "Express", category: "Backend" },
 	{ name: "Laravel", category: "Backend" },
@@ -562,6 +569,29 @@ export const projects: Project[] = [
 
 export const experiences: Experience[] = [
 	{
+		role: "Shopify Developer",
+		company: "Freelance",
+		period: "Dec 2024 – Present",
+		achievements: [
+			"Built and launched Shopify stores end to end, from store setup and theme selection to product catalogue, payments and shipping",
+			"Customized Shopify themes with Liquid, HTML, CSS and JavaScript, creating custom sections and blocks for Online Store 2.0",
+			"Integrated and configured Shopify apps for reviews, upsells, subscriptions, email marketing and inventory",
+			"Optimized store speed, mobile experience and on-page SEO to improve conversion rates",
+			"Set up Meta Pixel, Google Analytics and Google and Meta shopping channels for tracking and ads",
+			"Automated order, customer and marketing workflows with Shopify Flow, webhooks and n8n",
+		],
+		technologies: [
+			"Shopify",
+			"Liquid",
+			"Online Store 2.0",
+			"Shopify Apps",
+			"Shopify Flow",
+			"JavaScript",
+			"Meta Pixel",
+			"SEO",
+		],
+	},
+	{
 		role: "Senior Full Stack Developer",
 		company: "Max HR",
 		period: "May 2023 – Present",
@@ -735,6 +765,12 @@ export const services: Service[] = [
 		title: "WordPress Development",
 		description:
 			"Custom WordPress plugins, themes, and performance optimization.",
+		icon: "layout",
+	},
+	{
+		title: "Shopify Development",
+		description:
+			"2 years building Shopify stores: setup, Liquid theme customization, apps, speed and SEO.",
 		icon: "layout",
 	},
 	{

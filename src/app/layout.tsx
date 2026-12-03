@@ -11,7 +11,7 @@ const SITE_URL =
 
 const TITLE = "Sarmad Saleem | Full Stack Developer & AI Automation";
 const DESCRIPTION =
-  "Senior Full Stack Developer building SaaS, CRM/ERP and AI automation with React, Angular, Node.js, Laravel, n8n and GoHighLevel. Based in Karachi.";
+  "Senior Full Stack Developer building SaaS, CRM/ERP and AI automation with React, Angular, Node.js, Laravel, Shopify, n8n and GoHighLevel. Based in Karachi.";
 const OG_IMAGE = {
   url: "/og-cover.png",
   width: 1200,
@@ -40,6 +40,8 @@ export const metadata: Metadata = {
     "PHP Developer",
     "Node.js Developer",
     "Flutter Developer",
+    "Shopify Developer",
+    "Shopify Liquid Theme Development",
     "DevOps",
     "DevSecOps",
     "CRM and ERP Development",
@@ -144,6 +146,7 @@ const jsonLd = {
         "Laravel",
         "PHP",
         "Flutter",
+        "Shopify",
         "DevOps",
         "DevSecOps",
         "AWS",
